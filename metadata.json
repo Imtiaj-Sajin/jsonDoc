@@ -1,0 +1,5 @@
+{
+  "name": "jsonDoc",
+  "description": "A next-generation, architecture-level structured document editor. Features a human-readable, heavy JSON file format (.nexus), professional word-processing UI, and AI-assisted content generation.",
+  "requestFramePermissions": []
+}
